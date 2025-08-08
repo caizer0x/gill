@@ -1,0 +1,44 @@
+Case,Total Unboxings
+Fever Case,11696106
+Revolution Case,3967711
+Dreams & Nightmares Case,3696960
+Kilowatt Case,3128326
+Fracture Case,2990529
+Recoil Case,2898651
+Anubis Collection Package,1402603
+Gallery Case,1167137
+Snakebite Case,724317
+Clutch Case,559401
+Danger Zone Case,498960
+Prisma 2 Case,467236
+Prisma Case,379649
+Gamma 2 Case,249227
+Spectrum 2 Case,245489
+Chroma 3 Case,241215
+Horizon Case,235517
+Chroma 2 Case,198480
+Revolver Case,164753
+Operation Breakout Weapon Case,158760
+Spectrum Case,149173
+Glove Case,136080
+CS20 Case,136080
+Gamma Case,133713
+Falchion Case,123456
+Operation Wildfire Case,104463
+Operation Phoenix Weapon Case,90720
+Shadow Case,87369
+Chroma Case,62678
+Operation Broken Fang Case,60778
+Operation Riptide Case,53181
+Winter Offensive Weapon Case,26731
+Operation Vanguard Weapon Case,22296
+Shattered Web Case,18993
+CS:GO Weapon Case,13384
+Operation Hydra Case,11396
+CS:GO Weapon Case 2,10968
+CS:GO Weapon Case 3,9401
+Huntsman Weapon Case,8774
+eSports 2013 Winter Case,8357
+eSports 2014 Summer Case,7597
+Operation Bravo Case,4785
+eSports 2013 Case,3538
